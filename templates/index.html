@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarkov Loadout Advisor V2</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 나만의 타르코프 무장 추천기</h1>
+        <p class="subtitle">교전 스타일과 예산에 맞춘 최적의 로드아웃을 실시간으로 조합해 드립니다.</p>
+        
+        <div class="input-section">
+            <div class="budget-header">
+                <label for="budget">가용 예산 (루블): <span id="budgetValue">500,000</span> ₽</label>
+                <div class="preset-buttons">
+                    <button type="button" class="preset-btn" onclick="setBudget(150000)">15만 (가성비)</button>
+                    <button type="button" class="preset-btn" onclick="setBudget(500000)">50만 (중급)</button>
+                    <button type="button" class="preset-btn" onclick="setBudget(1000000)">100만 (상급)</button>
+                    <button type="button" class="preset-btn" onclick="setBudget(2000000)">200만 (종결)</button>
+                    <button type="button" class="preset-btn" onclick="setBudget(3000000)">300만 (극종결)</button>
+                </div>
+            </div>
+            <input type="range" id="budget" min="30000" max="3000000" step="10000" value="500000" oninput="updateBudgetValue(this.value)">
+            
+            <label for="style">교전 스타일:</label>
+            <select id="style">
+                <option value="balanced">밸런스 (일반 맵 - 커스텀, 리저브, 스트리트)</option>
+                <option value="close">근접전 (초근접 CQB - 팩토리, 랩)</option>
+                <option value="sniper">장거리 (원거리 저격 - 우드, 쇼어라인, 등대)</option>
+            </select>
+            
+            <button id="submit-btn" class="main-btn" onclick="getLoadout()">무장 추천받기</button>
+        </div>
+        
+        <div id="loading" class="hidden">교전 스타일과 예산에 맞는 최적의 조합을 계산 중입니다...</div>
+        
+        <div id="result" class="hidden result-section">
+            <div class="result-header">
+                <h2>🔫 추천 무장 세트</h2>
+                <span id="res-style-badge" class="style-badge">-</span>
+            </div>
+
+            <div class="briefing-box">
+                <p id="res-comment" class="briefing-comment">-</p>
+                <p class="briefing-ammo"><strong>💡 추천 탄약:</strong> <span id="res-ammo">-</span></p>
+            </div>
+
+            <div class="loadout-grid">
+                <div class="item-card">
+                    <h3>무기 (Gun)</h3>
+                    <p id="res-gun-name" class="item-name">-</p>
+                    <p id="res-gun-price" class="item-price">-</p>
+                </div>
+                <div class="item-card">
+                    <h3>방어구 (Armor)</h3>
+                    <p id="res-armor-name" class="item-name">-</p>
+                    <p id="res-armor-price" class="item-price">-</p>
+                </div>
+                <div class="item-card">
+                    <h3>헬멧 (Helmet)</h3>
+                    <p id="res-helmet-name" class="item-name">-</p>
+                    <p id="res-helmet-price" class="item-price">-</p>
+                </div>
+                <div class="item-card">
+                    <h3>전술 조끼 (Rig)</h3>
+                    <p id="res-rig-name" class="item-name">-</p>
+                    <p id="res-rig-price" class="item-price">-</p>
+                </div>
+            </div>
+            <div class="total-cost">
+                <div class="remaining-text">잔여 예산: <span id="res-remaining">0</span> ₽</div>
+                <h3>장바구니 총액: <span id="res-total">0</span> ₽</h3>
+            </div>
+        </div>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,795 @@
+[
+    {
+        "name": "ADAR 2-15 5.56x45 카빈 (기본)",
+        "shortName": "ADAR",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Assault carbine"
+        },
+        "basePrice": 28000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "AK-74N 5.45x39 돌격소총 (가성비 세팅)",
+        "shortName": "AK-74N",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 65000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "AKM 7.62x39 돌격소총 (중반부 모딩)",
+        "shortName": "AKM",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 115000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "M4A1 5.56x45 돌격소총 (중급 전술 모딩)",
+        "shortName": "M4A1",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 185000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "RD-704 7.62x39 돌격소총 (반동 제어 모딩)",
+        "shortName": "RD-704",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 290000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "CMMG Mk47 Mutant 7.62x39 (상급 메타 모딩)",
+        "shortName": "Mk47 Mutant",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 420000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "M4A1 5.56x45 풀모딩 메타 (Vudu 1-6x + 소음기)",
+        "shortName": "M4A1 Meta",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 580000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "SIG MCX SPEAR 6.8x51 풀모딩 종결 세팅",
+        "shortName": "MCX SPEAR",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 850000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "SIG MCX SPEAR 6.8x51 + REAP-IR 열화상 종결 세팅",
+        "shortName": "SPEAR Thermal",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 1350000,
+        "styles": [
+            "balanced"
+        ]
+    },
+    {
+        "name": "PP-91 Kedr 9x18PM 기관단총",
+        "shortName": "Kedr",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "SMG"
+        },
+        "basePrice": 22000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "MP-153 12게이지 반자동 샷건 (플레셰트 세팅)",
+        "shortName": "MP-153",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Shotgun"
+        },
+        "basePrice": 48000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "HK MP5 9x19 기관단총 (소음기 모딩)",
+        "shortName": "MP5SD",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "SMG"
+        },
+        "basePrice": 85000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "KS-23M 23x75mm 특수 샷건 (섬광/산탄 근접 세팅)",
+        "shortName": "KS-23M",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Shotgun"
+        },
+        "basePrice": 135000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "FN P90 5.7x28 기관단총 (CQB 소음 세팅)",
+        "shortName": "P90",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "SMG"
+        },
+        "basePrice": 210000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "HK MP7A2 4.6x30 기관단총 (랩/팩토리 근접 메타)",
+        "shortName": "MP7A2",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "SMG"
+        },
+        "basePrice": 310000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "TDI Kriss Vector .45 ACP 풀모딩 (초고연사 CQB 메타)",
+        "shortName": "Vector .45",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "SMG"
+        },
+        "basePrice": 460000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "AS VAL 9x39 특수 돌격소총 풀모딩 (근접 멜팅 종결)",
+        "shortName": "AS VAL Meta",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Assault carbine"
+        },
+        "basePrice": 690000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "HK 416A5 5.56x45 CQB 풀모딩 + 100발 드럼탄창 종결",
+        "shortName": "HK416 CQB",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Assault rifle"
+        },
+        "basePrice": 1150000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "Mosin 7.62x54R 볼트액션 저격소총 (PU 스코프)",
+        "shortName": "Mosin",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Sniper rifle"
+        },
+        "basePrice": 38000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "VPO-215 Gornostay .366 TKM 볼트액션 (AP-M 세팅)",
+        "shortName": "VPO-215",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Sniper rifle"
+        },
+        "basePrice": 55000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "SVDS 7.62x54R 지정사수소총 (저배율 스코프)",
+        "shortName": "SVDS",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Marksman rifle"
+        },
+        "basePrice": 130000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "DVL-10 7.62x51 무소음 저격소총 (Saboteur)",
+        "shortName": "DVL-10",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Sniper rifle"
+        },
+        "basePrice": 220000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "Knight's Armament SR-25 7.62x51 DMR (소음+가변배율)",
+        "shortName": "SR-25",
+        "types": [
+            "gun"
+        ],
+        "category": {
+            "name": "Marksman rifle"
+        },
+        "basePrice": 360000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "HK G28 7.62x51 지정사수소총 (풀모딩 장거리 메타)",
+        "shortName": "HK G28",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Marksman rifle"
+        },
+        "basePrice": 540000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "Accuracy International AXMC .338 Lapua 저격소총",
+        "shortName": "AXMC .338",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Sniper rifle"
+        },
+        "basePrice": 780000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "SWORD Mk-18 Mjolnir .338 LM + FLIR 열화상 종결",
+        "shortName": "Mk-18 FLIR",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Marksman rifle"
+        },
+        "basePrice": 1250000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "SWORD Mk-18 Mjolnir .338 LM + REAP-IR 열화상 극종결",
+        "shortName": "Mk-18 REAP-IR",
+        "types": [
+            "gun",
+            "preset"
+        ],
+        "category": {
+            "name": "Marksman rifle"
+        },
+        "basePrice": 1650000,
+        "styles": [
+            "sniper"
+        ]
+    },
+    {
+        "name": "PACA Soft Armor (2클래스 경량 방탄복)",
+        "shortName": "PACA",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 28000,
+        "styles": [
+            "balanced",
+            "sniper",
+            "close"
+        ]
+    },
+    {
+        "name": "6B23-1 3클래스 방탄복 (초반 가성비)",
+        "shortName": "6B23-1",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 48000,
+        "styles": [
+            "balanced",
+            "close"
+        ]
+    },
+    {
+        "name": "HighCom Trooper TFO (4클래스 경량 기동 방탄복)",
+        "shortName": "Trooper",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 95000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "Korund-VM (5클래스 전신 방호 중장갑)",
+        "shortName": "Korund-VM",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 145000,
+        "styles": [
+            "balanced",
+            "close"
+        ]
+    },
+    {
+        "name": "BNTI Gzhel-K (5클래스 전신 경량 방탄복)",
+        "shortName": "Gzhel-K",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 185000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "IOTV Gen4 Full Protection (5클래스 팔/복부 풀방호)",
+        "shortName": "Gen4 Full",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 260000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "5.11 Tactical Hexgrid (6클래스 초경량 플레이트 캐리어)",
+        "shortName": "Hexgrid",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 340000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "LBT-6094A Slick Plate Carrier (6클래스 최상급 경량 방탄복)",
+        "shortName": "Slick",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 420000,
+        "styles": [
+            "balanced",
+            "sniper",
+            "close"
+        ]
+    },
+    {
+        "name": "6B43 Zabralo-Sh (6클래스 전신 초중장갑)",
+        "shortName": "Zabralo",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 550000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "NFM THOR Integrated Carrier (6클래스 전신 최고등급 중장갑)",
+        "shortName": "THOR IC",
+        "types": [
+            "armor"
+        ],
+        "category": {
+            "name": "Armor vest"
+        },
+        "basePrice": 780000,
+        "styles": [
+            "close",
+            "balanced"
+        ]
+    },
+    {
+        "name": "SSh-68 철모 (도탄율 높음 / 저예산)",
+        "shortName": "SSh-68",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 20000,
+        "styles": [
+            "balanced",
+            "sniper",
+            "close"
+        ]
+    },
+    {
+        "name": "6B47 Ratnik-BSh 헬멧 (헤드셋 호환)",
+        "shortName": "6B47 Ratnik",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 38000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "ZSh-1-2M 헬멧 + 안면 바이저 (근접 보호)",
+        "shortName": "ZSh-1-2M",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 68000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "HighCom Striker ULACH (4클래스 귀 보호 헤드셋 호환)",
+        "shortName": "ULACH",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 92000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "Diamond Age Bastion 헬멧 + 6클래스 추가 장갑판",
+        "shortName": "Bastion + Plate",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 165000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "Team Wendy EXFIL Ballistic 헬멧 + 안면 실드 풀세트",
+        "shortName": "EXFIL Full",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 230000,
+        "styles": [
+            "balanced",
+            "close"
+        ]
+    },
+    {
+        "name": "Altyn 방탄 헬멧 + 5클래스 방탄 바이저 (근접 탱킹)",
+        "shortName": "Altyn Full",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 290000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "Rys-T 방탄 헬멧 + 5클래스 방탄 바이저 (근접 최고등급)",
+        "shortName": "Rys-T Full",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 380000,
+        "styles": [
+            "close"
+        ]
+    },
+    {
+        "name": "Ops-Core FAST MT + GPNVG-18 4안 야간투시경 풀세트",
+        "shortName": "FAST MT + GPNVG",
+        "types": [
+            "helmet"
+        ],
+        "category": {
+            "name": "Helmet"
+        },
+        "basePrice": 460000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "Scav Vest (초경량 저예산 조끼)",
+        "shortName": "Scav Vest",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 7000,
+        "styles": [
+            "sniper",
+            "balanced",
+            "close"
+        ]
+    },
+    {
+        "name": "Bank Robber 전술 조끼 (가성비)",
+        "shortName": "Bank Robber",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 14000,
+        "styles": [
+            "sniper",
+            "balanced",
+            "close"
+        ]
+    },
+    {
+        "name": "UMTBS 6Sh112 Scout-Sniper 전술 리그",
+        "shortName": "Scout-Sniper",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 28000,
+        "styles": [
+            "sniper",
+            "balanced"
+        ]
+    },
+    {
+        "name": "WARTECH TV-109 + TV-106 전술 리그",
+        "shortName": "TV-109",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 42000,
+        "styles": [
+            "balanced",
+            "sniper"
+        ]
+    },
+    {
+        "name": "Blackhawk! Commando Chest Harness (대용량 리그)",
+        "shortName": "Commando",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 58000,
+        "styles": [
+            "balanced",
+            "close"
+        ]
+    },
+    {
+        "name": "ANA Tactical Alpha Chest Rig (2x2 대용량 20칸 리그)",
+        "shortName": "Alpha Rig",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 85000,
+        "styles": [
+            "balanced",
+            "close"
+        ]
+    },
+    {
+        "name": "LBT-1961A Load Bearing Chest Rig (경량 고속 재장전 리그)",
+        "shortName": "LBT-1961A",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 110000,
+        "styles": [
+            "sniper",
+            "balanced"
+        ]
+    },
+    {
+        "name": "Velocity Systems MPPV Multi-Purpose Patrol Vest (24칸 최상급 리그)",
+        "shortName": "MPPV Rig",
+        "types": [
+            "rig"
+        ],
+        "category": {
+            "name": "Tactical rig"
+        },
+        "basePrice": 155000,
+        "styles": [
+            "close",
+            "balanced"
+        ]
+    }
+]
